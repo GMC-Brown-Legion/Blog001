@@ -1,0 +1,32 @@
+    :root {
+      --forest-green: #2F4F4F;
+      --lime-green: #32CD32;
+      --olive-green: #6B8E23;
+    }
+    .bg-forest-green {
+      background-color: var(--forest-green);
+    }
+    .text-forest-green {
+      color: var(--forest-green);
+    }
+    .bg-lime-green {
+      background-color: var(--lime-green);
+    }
+    .text-lime-green {
+      color: var(--lime-green);
+    }
+    .bg-olive-green {
+      background-color: var(--olive-green);
+    }
+    .hover\:bg-forest-green:hover {
+      background-color: var(--forest-green);
+    }
+    .hover\:bg-olive-green:hover {
+      background-color: var(--olive-green);
+    }
+    .hover\:text-lime-green:hover {
+      color: var(--lime-green);
+    }
+    .focus\:ring-lime-green:focus {
+      --tw-ring-color: var(--lime-green);
+    }
